@@ -47,9 +47,9 @@ Most of the repositories here are mathematical modeling reproductions, AI Agent 
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Alton-90&bg_color=0d1117&color=a78bfa&line=a855f7&point=ffffff&area=true&hide_border=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Alton-90&bg_color=ffffff&color=6d28d9&line=8b5cf6&point=4c1d95&area=true&hide_border=true" />
-  <img width="100%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Alton-90&theme=tokyo-night&area=true&hide_border=true" />
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/activity-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./profile/activity-graph-light.svg" />
+  <img width="100%" alt="GitHub contribution activity graph" src="./profile/activity-graph-dark.svg" />
 </picture>
 
 <br />

@@ -1,0 +1,42 @@
+name: Update Activity Graph
+
+on:
+  schedule:
+    # 每天 UTC 02:30（北京时间 10:30）自动更新近 31 天贡献曲线图
+    - cron: "30 2 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/activity-graph.yml"
+      - "scripts/generate_activity_graph.py"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Generate dual-theme activity graph SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python scripts/generate_activity_graph.py
+
+      - name: Commit generated activity graphs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/activity-graph-*.svg
+          git commit -m "Update GitHub activity graph" || exit 0
+          git push
