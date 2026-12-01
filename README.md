@@ -19,11 +19,16 @@ Most of the repositories here are mathematical modeling reproductions, AI Agent 
 
 ## Featured projects
 
-- [fudan-course-advisor](https://github.com/Alton-90/fudan-course-advisor) — 复旦大学 2+X 选课与评教数据驱动工具箱
-- [math-modeling-2026-huashu-c](https://github.com/Alton-90/math-modeling-2026-huashu-c) — 2026 华数杯 C 题全国一等奖论文、代码与结果复现
-- [cumcm-2026-problem-b](https://github.com/Alton-90/cumcm-2026-problem-b) — 2026 全国大学生数学建模竞赛 B 题上海赛区三等奖复现包
-- [huashu-modeling-skills](https://github.com/Alton-90/huashu-modeling-skills) — 面向数学建模竞赛的 AI Agent Skill 工作流集合
-- [spark-pet-classroom](https://github.com/Alton-90/spark-pet-classroom) — 灵感萌宠课堂：赋能乡村教育的离线 Web 应用
+<!-- REPOS:START -->
+- [fudan-xk-automation-research](https://github.com/Alton-90/fudan-xk-automation-research) (`JavaScript` · ⭐ 2) — 浏览器状态同步、人在回路交互与受控异步任务调度的工程技术研究原型（AGPL-3.0）
+- [fudan-course-advisor](https://github.com/Alton-90/fudan-course-advisor) (`JavaScript` · ⭐ 6) — 复旦大学 2+X 选课与评教数据驱动工具箱（评教并发采集 + 开放课表采集 + 2+X 缺口自动匹配）
+- [ai-agent-training-2026-11-07](https://github.com/Alton-90/ai-agent-training-2026-11-07) (⭐ 5) — AI Agent 中文培训课件：模型评测、国内用户 GPT 充值的七种途径、Codex 操作、插件与 Skill。
+- [cumcm-2026-problem-b](https://github.com/Alton-90/cumcm-2026-problem-b) (`Python` · ⭐ 2) — 2026 全国大学生数学建模竞赛 B 题 · 上海赛区三等奖 · 论文和公开复现包
+- [cumcm-b-skill](https://github.com/Alton-90/cumcm-b-skill) (`Python` · ⭐ 2) — 国赛 B 题 Skill R1–R6 · 团队训练过程、三轮盲测、训练资料与复验
+- [huashu-modeling-skills](https://github.com/Alton-90/huashu-modeling-skills) (⭐ 2) — 华数杯数学建模初版工作流 · 28 个项目级 Skill
+- [math-modeling-2026-huashu-c](https://github.com/Alton-90/math-modeling-2026-huashu-c) (`Python` · ⭐ 2) — 2026 华数杯 C 题 · 全国一等奖 · 论文、四问代码与结果
+- [spark-pet-classroom](https://github.com/Alton-90/spark-pet-classroom) (`JavaScript` · ⭐ 2) — 灵感萌宠课堂｜赋能乡村教育的离线网页应用：课堂激励、宠物成长与 AI 提示词学习。复旦大学管理学院2026年朝阳行动AI专员二等奖。
+<!-- REPOS:END -->
 
 ## Tools
 
