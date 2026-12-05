@@ -21,7 +21,7 @@ Most of the repositories here are mathematical modeling reproductions, AI Agent 
 
 <!-- REPOS:START -->
 - [fudan-xk-automation-research](https://github.com/Alton-90/fudan-xk-automation-research) (`JavaScript` · ⭐ 3) — 浏览器状态同步、人在回路交互与受控异步任务调度的工程技术研究原型（AGPL-3.0）
-- [fudan-course-advisor](https://github.com/Alton-90/fudan-course-advisor) (`JavaScript` · ⭐ 9) — 复旦大学 2+X 选课与评教数据驱动工具箱（评教并发采集 + 开放课表采集 + 2+X 缺口自动匹配）
+- [fudan-course-advisor](https://github.com/Alton-90/fudan-course-advisor) (`JavaScript` · ⭐ 10) — 复旦大学 2+X 选课与评教数据驱动工具箱（评教并发采集 + 开放课表采集 + 2+X 缺口自动匹配）
 - [ai-agent-training-2026-11-07](https://github.com/Alton-90/ai-agent-training-2026-11-07) (⭐ 5) — AI Agent 中文培训课件：模型评测、国内用户 GPT 充值的七种途径、Codex 操作、插件与 Skill。
 - [cumcm-2026-problem-b](https://github.com/Alton-90/cumcm-2026-problem-b) (`Python` · ⭐ 2) — 2026 全国大学生数学建模竞赛 B 题 · 上海赛区三等奖 · 论文和公开复现包
 - [cumcm-b-skill](https://github.com/Alton-90/cumcm-b-skill) (`Python` · ⭐ 2) — 国赛 B 题 Skill R1–R6 · 团队训练过程、三轮盲测、训练资料与复验
