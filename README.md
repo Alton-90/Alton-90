@@ -20,6 +20,7 @@ Most of the repositories here are mathematical modeling reproductions, AI Agent 
 ## Featured projects
 
 <!-- REPOS:START -->
+- [AIgroup-public](https://github.com/Alton-90/AIgroup-public) (`Go` · ⭐ 1) — Self-hosted AI agent collaboration for Feishu and Discord, based on bothouse.
 - [fudan-xk-automation-research](https://github.com/Alton-90/fudan-xk-automation-research) (`JavaScript` · ⭐ 3) — 浏览器状态同步、人在回路交互与受控异步任务调度的工程技术研究原型（AGPL-3.0）
 - [fudan-course-advisor](https://github.com/Alton-90/fudan-course-advisor) (`JavaScript` · ⭐ 10) — 复旦大学 2+X 选课与评教数据驱动工具箱（评教并发采集 + 开放课表采集 + 2+X 缺口自动匹配）
 - [ai-agent-training-2026-11-07](https://github.com/Alton-90/ai-agent-training-2026-11-07) (⭐ 5) — AI Agent 中文培训课件：模型评测、国内用户 GPT 充值的七种途径、Codex 操作、插件与 Skill。
